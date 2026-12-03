@@ -1,4 +1,5 @@
-# Chinesse lenovo bootanimation for TB330FUP resolution 1920x1200
+# Chinesse lenovo bootanimation
+## its originaly for TB330FUP resolution 1920x1200 with magisk
 <img src="https://raw.githubusercontent.com/chocolife13/Lenovo_Chinesse_Bootanimation/refs/heads/main/preview.gif" width="300">
 
 
