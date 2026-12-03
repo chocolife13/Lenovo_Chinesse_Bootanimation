@@ -3,3 +3,7 @@
 
 
 for magisk use the module.zip and for others use the bootanimation.zip
+
+
+oh and i put the .anicraft if u want to edit yaaahhh
+u can do whatever u want with just if u can say its made by chocolife13 thxxx
